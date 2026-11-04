@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Recordings, trained models and every computed result: never versioned (see data/README.md).
+# Only data/README.md is tracked under data/.
+data/*
+!data/README.md
+output/
+figures/out/
+*.pt
+*.pkl
+*.npz
+*.parquet
+*.mp4
+*.zip
+!assets/*.npz
+
+# Larsch lab screen data and anything derived from it (unpublished; its DATA_USE.md: keep out of git)
+schizscreen_twin_v1*
+behavior-phenotypes-main*
+
+# Local tooling
+.claude/
